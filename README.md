@@ -1,86 +1,117 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=ronnie-allen">
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=ronnie-allen" alt="visitors">
 
-<h4 align="center">I can do all things through Christ who strengthens me<br>Philippians 4:13</h4>
-
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+%F0%9F%91%8B;ThissThis+This+is+Ronnie%20A%20+Jeffrey....Here;Nice+to+meet+you!&center=true&size=30">
-  </a>
-</h1>
-
-<h5 align="center">
-  <code><a href="https://www.linkedin.com/in/ronnie-a-jeffrey-0901b22bb/" title="LinkedIn Profile"><img width="22" src="./Images/LinkedIn_logo_initials.png"> LinkedIn</a></code>
-  <code><a href="https://medium.com/@ronnieallen2005" title="Medium Profile"><img width="22" src="./Images/images.png"> Medium</a></code>
-  <code><a href="https://www.instagram.com/ronnie_allen_jeffrey/" title="Instagram Profile"><img width="22" src="./Images/Instagram_icon.png"> Instagram</a></code>
-</h5>
-<br>
-
-## 👨‍💻 About Me
+<!-- ═══════════════ HEADER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=240&section=header&text=Ronnie%20A%20Jeffrey&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Agentic%20AI%20Engineer%20%E2%80%A2%20Full-Stack%20Builder%20%E2%80%A2%20Coimbatore%2C%20India&descSize=18&descAlignY=58" width="100%" alt="Ronnie A Jeffrey header"/>
+</p>
 
 <p align="center">
-  Hi, I'm <strong>Ronnie A Jeffrey</strong>, a passionate student and developer from <strong>Coimbatore, Tamil Nadu</strong> 🇮🇳
-  <br><br>
-  🎓 Pursuing my <strong>Bachelor's in Artificial Intelligence</strong> at <strong>Karunya University</strong>
-  <br>
-  💡 I love exploring new technologies and learning everything about them
-  <br>
-  🤖 Currently diving deep into <strong>AI Agents, LLMs, and Machine Learning</strong>
-  <br>
-  🌱 Always learning, always growing
-  <br>
-  💬 Ask me about <strong>AI, Web Development, Mobile Apps, or anything tech!</strong>
-  <br>
-  📫 Reach me at: <a href="mailto:ronnieallen2005@gmail.com">ronnieallen2005@gmail.com</a>
-  <br>
-  ⚡ Fun fact: I believe in continuous improvement and lifelong learning!
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=00C6FF&center=true&vCenter=true&width=760&height=50&lines=Hello%2C+there!+%F0%9F%91%8B+I'm+Ronnie;I+build+AI+agents+that+actually+ship+%F0%9F%A4%96;LLMs+%C2%B7+RAG+%C2%B7+LangGraph+%C2%B7+MCP;Full-stack+%2B+AI+%3D+products+people+use+%F0%9F%9A%80;Let's+build+something+amazing+together+%E2%9C%A8" alt="Typing SVG"/>
+  </a>
 </p>
+
+<h4 align="center"><i>"I can do all things through Christ who strengthens me"</i> — Philippians 4:13 ✝️</h4>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/💼_Role-Agentic_AI_Intern-7F5AF0?style=for-the-badge&labelColor=0d1117" alt="Role"/>
+  <img src="https://img.shields.io/badge/🎓_B.Tech_AI-Karunya_University_(Graduated)-00C6FF?style=for-the-badge&labelColor=0d1117" alt="Education"/>
+  <img src="https://img.shields.io/badge/📍_Coimbatore-Tamil_Nadu,_India-FF6B6B?style=for-the-badge&labelColor=0d1117" alt="Location"/>
+  <img src="https://img.shields.io/badge/🟢_Open_to-Collabs_%26_Opportunities-2ea44f?style=for-the-badge&labelColor=0d1117" alt="Open to work"/>
+</p>
+
+<p align="center">
+  <a href="https://ronnie-a-jeffrey.tech"><img src="https://img.shields.io/badge/Portfolio-ronnie--a--jeffrey.tech-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/ronnie-a-jeffrey-0901b22bb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@ronnieallen2005"><img src="https://img.shields.io/badge/Medium-Read_my_blogs-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://www.instagram.com/ronnie_allen_jeffrey/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:ronnieallen2005@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<br>
+
+## 👨‍💻 `whoami`
+
+```python
+class Ronnie:
+    name        = "Ronnie A Jeffrey"
+    role        = "Agentic AI Intern → building toward AI Engineer"
+    education   = "B.Tech in Artificial Intelligence · Karunya University ✅ (graduated)"
+    base        = "Coimbatore, Tamil Nadu 🇮🇳"
+    obsessions  = ["AI Agents", "LLMs", "RAG Systems", "Machine Learning"]
+    superpower  = "Turning 'what if?' into a working full-stack prototype"
+    fuel        = ["Horlicks ☕", "Prayer 🙏", "Curiosity"]
+    mindset     = "Always learning, always growing"
+
+    def ask_me_about(self):
+        return ["AI", "Web Development", "Mobile Apps", "anything tech!"]
+
+    def contact(self):
+        return "ronnieallen2005@gmail.com"
+```
+
+<br>
+
+## 🧠 How I Build Agents
+
+```mermaid
+flowchart LR
+    U([👤 User Goal]) --> P{{🧭 Planner · LLM}}
+    P --> T[🛠️ Tools & MCP Servers]
+    P --> R[(📚 RAG · Vector DB)]
+    T --> E[⚙️ Executor]
+    R --> E
+    E --> C{✅ Critic / Eval}
+    C -- needs work --> P
+    C -- looks good --> O([🚀 Result])
+    classDef core fill:#302b63,stroke:#00c6ff,color:#fff,stroke-width:2px;
+    classDef io fill:#0f0c29,stroke:#7f5af0,color:#fff,stroke-width:2px;
+    class P,E,C,T,R core;
+    class U,O io;
+```
+
+<p align="center"><sub>Plan → Retrieve → Act → Evaluate → Iterate. Every agent I build follows this loop.</sub></p>
 
 <br>
 
 ## 🎯 Current Focus
 
-```yaml
-Learning: AI Agents, LangChain, RAG Systems, Vector Databases
-Building: Full-stack AI-powered applications
-Exploring: MLOps, Cloud Deployment, Microservices
-Reading: Latest research papers on LLMs and Transformer architectures
-```
-
-<hr>
-
-## 💼 What I'm Up To
-
 <table>
   <tr>
     <td>🔭</td>
-    <td><strong>Currently Working On</strong></td>
-    <td>Building intelligent AI agents and exploring LangChain workflows</td>
+    <td><strong>Working On</strong></td>
+    <td>Building intelligent AI agents and exploring LangChain / LangGraph workflows as an <strong>Agentic AI Intern</strong></td>
   </tr>
   <tr>
     <td>🌱</td>
-    <td><strong>Currently Learning</strong></td>
-    <td>Advanced RAG techniques, Vector Databases, and Prompt Engineering</td>
+    <td><strong>Learning</strong></td>
+    <td>Advanced RAG techniques, Vector Databases, AI Agents &amp; Prompt Engineering</td>
+  </tr>
+  <tr>
+    <td>🏗️</td>
+    <td><strong>Building</strong></td>
+    <td>Full-stack AI-powered applications</td>
+  </tr>
+  <tr>
+    <td>🧪</td>
+    <td><strong>Exploring</strong></td>
+    <td>MLOps, Cloud Deployment, Microservices</td>
+  </tr>
+  <tr>
+    <td>📖</td>
+    <td><strong>Reading</strong></td>
+    <td>Latest research papers on LLMs and Transformer architectures</td>
   </tr>
   <tr>
     <td>👯</td>
-    <td><strong>Looking to Collaborate</strong></td>
-    <td>Open-source AI projects, Full-stack applications, and Innovative tech solutions</td>
-  </tr>
-  <tr>
-    <td>🤔</td>
-    <td><strong>Ask Me About</strong></td>
-    <td>Python, JavaScript, React, AI/ML, Web Development, Mobile Apps</td>
-  </tr>
-  <tr>
-    <td>⚡</td>
-    <td><strong>Fun Fact</strong></td>
-    <td>I debug code faster with Horlicks ☕ and solve problems better with prayer 🙏</td>
+    <td><strong>Collaborating</strong></td>
+    <td>Open-source AI projects, full-stack apps, and innovative tech solutions</td>
   </tr>
 </table>
 
-<hr>
+<br>
 
-## 🔥 Tech Stack
+## 🔥 Tech Arsenal
 
 <table align="center">
   <tr>
@@ -88,100 +119,116 @@ Reading: Latest research papers on LLMs and Transformer architectures
     <th>Technologies</th>
   </tr>
   <tr>
-    <td><strong>💻 Programming Languages</strong></td>
-    <td>
-      <img title="C" height="25" src="https://skillicons.dev/icons?i=c" />
-      <img title="C++" height="25" src="https://skillicons.dev/icons?i=cpp" />
-      <img title="Python" height="25" src="https://skillicons.dev/icons?i=py" />
-      <img title="Java" height="25" src="https://skillicons.dev/icons?i=java" />
-      <img title="JavaScript" height="25" src="https://skillicons.dev/icons?i=js" />
-      <img title="TypeScript" height="25" src="https://skillicons.dev/icons?i=ts" />
-      <img title="Dart" height="25" src="https://skillicons.dev/icons?i=dart" />
-    </td>
+    <td><strong>💻 Languages</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,dart&perline=7" alt="Languages"/></td>
   </tr>
   <tr>
-    <td><strong>🌐 Frontend Development</strong></td>
-    <td>
-      <img title="HTML5" height="25" src="https://skillicons.dev/icons?i=html" />
-      <img title="CSS3" height="25" src="https://skillicons.dev/icons?i=css" />
-      <img title="Bootstrap" height="25" src="https://skillicons.dev/icons?i=bootstrap" />
-      <img title="React" height="25" src="https://skillicons.dev/icons?i=react" />
-      <img title="Next.js" height="25" src="https://skillicons.dev/icons?i=nextjs" />
-    </td>
+    <td><strong>🌐 Frontend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs&perline=5" alt="Frontend"/></td>
   </tr>
   <tr>
-    <td><strong>⚙️ Backend Development</strong></td>
-    <td>
-      <img title="Node.js" height="25" src="https://skillicons.dev/icons?i=nodejs" />
-      <img title="Express.js" height="25" src="https://skillicons.dev/icons?i=express" />
-      <img title="Django" height="25" src="https://skillicons.dev/icons?i=django" />
-      <img title="Flask" height="25" src="https://skillicons.dev/icons?i=flask" />
-      <img title="FastAPI" height="25" src="https://skillicons.dev/icons?i=fastapi" />
-    </td>
+    <td><strong>⚙️ Backend</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi&perline=5" alt="Backend"/></td>
   </tr>
   <tr>
-    <td><strong>📱 Mobile Development</strong></td>
-    <td>
-      <img title="Flutter" height="25" src="https://skillicons.dev/icons?i=flutter" />
-    </td>
+    <td><strong>📱 Mobile</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter" alt="Mobile"/></td>
   </tr>
   <tr>
     <td><strong>🗄️ Databases</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&perline=4" alt="Databases"/></td>
+  </tr>
+  <tr>
+    <td><strong>🤖 AI / ML</strong></td>
     <td>
-      <img title="MongoDB" height="25" src="https://skillicons.dev/icons?i=mongodb" />
-      <img title="MySQL" height="25" src="https://skillicons.dev/icons?i=mysql" />
-      <img title="PostgreSQL" height="25" src="https://skillicons.dev/icons?i=postgres" />
-      <img title="Firebase" height="25" src="https://skillicons.dev/icons?i=firebase" />
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4" alt="AI/ML"/>
+      <br>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
+      <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith"/>
+      <img src="https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="AutoGen"/>
+      <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" alt="CrewAI"/>
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP"/>
+      <img src="https://img.shields.io/badge/RAG-7F5AF0?style=flat-square" alt="RAG"/>
     </td>
   </tr>
   <tr>
-    <td><strong>🤖 AI/ML & Data Science</strong></td>
-    <td>
-      <img title="PyTorch" height="25" src="https://skillicons.dev/icons?i=pytorch" />
-      <img title="TensorFlow" height="25" src="https://skillicons.dev/icons?i=tensorflow" />
-      <img title="scikit-learn" height="25" src="https://skillicons.dev/icons?i=sklearn" />
-      <img title="OpenCV" height="25" src="https://skillicons.dev/icons?i=opencv" />
-      <img title="LangChain" height="25" src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" />
-      <img title="LangGraph" height="25" src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" />
-      <img title="LangSmith" height="25" src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" />
-      <img title="AutoGen" height="25" src="https://avatars.githubusercontent.com/u/11856285?s=200&v=4" />
-      <img title="CrewAI" height="25" src="https://avatars.githubusercontent.com/u/158965713?s=200&v=4" />
-      <img title="MCP" height="25" src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" />
-    </td>
+    <td><strong>🛠️ Tools</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=git,docker,linux,ubuntu,postman,figma&perline=6" alt="Tools"/></td>
   </tr>
+</table>
+
+<br>
+
+## 🚀 Featured Projects
+
+<!--
+  ✏️ TODO: replace REPO_NAME_1 / 2 / 3 / 4 with your best repositories.
+  Tip: lead with AI-agent / RAG projects that have a clear README, demo GIF and live link.
+-->
+
+<p align="center">
+  <a href="https://github.com/ronnie-allen/REPO_NAME_1"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ronnie-allen&repo=REPO_NAME_1&theme=radical&hide_border=true" alt="Project 1"/></a>
+  <a href="https://github.com/ronnie-allen/REPO_NAME_2"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ronnie-allen&repo=REPO_NAME_2&theme=radical&hide_border=true" alt="Project 2"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ronnie-allen/REPO_NAME_3"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ronnie-allen&repo=REPO_NAME_3&theme=radical&hide_border=true" alt="Project 3"/></a>
+  <a href="https://github.com/ronnie-allen/REPO_NAME_4"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ronnie-allen&repo=REPO_NAME_4&theme=radical&hide_border=true" alt="Project 4"/></a>
+</p>
+
+<br>
+
+## 🤝 Work With Me
+
+<table align="center">
   <tr>
-    <td><strong>🛠️ Tools & Others</strong></td>
-    <td>
-      <img title="Git" height="25" src="https://skillicons.dev/icons?i=git" />
-      <img title="Docker" height="25" src="https://skillicons.dev/icons?i=docker" />
-      <img title="Linux" height="25" src="https://skillicons.dev/icons?i=linux" />
-      <img title="Ubuntu" height="25" src="https://skillicons.dev/icons?i=ubuntu" />
-      <img title="Postman" height="25" src="https://skillicons.dev/icons?i=postman" />
-      <img title="Figma" height="25" src="https://skillicons.dev/icons?i=figma" />
+    <td align="center" width="33%">
+      <h3>🤖 AI Agents</h3>
+      Multi-step agents with tool use, memory, and evaluation loops using LangChain, LangGraph, AutoGen &amp; CrewAI
+    </td>
+    <td align="center" width="33%">
+      <h3>📚 RAG Systems</h3>
+      Retrieval pipelines with vector databases that ground LLMs in your own data
+    </td>
+    <td align="center" width="33%">
+      <h3>🌐 Full-Stack AI Apps</h3>
+      React / Next.js frontends, FastAPI / Node backends, Flutter mobile — shipped end to end
     </td>
   </tr>
 </table>
 
-<hr>
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  
-### 📈 Overall Stats
-  
 <p align="center">
-  <a href="https://github.com/ronnie-allen">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ronnie-allen&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ronnie-allen&layout=compact&langs_count=8&theme=react&hide_border=true&exclude_repo=comp426"/>
+  <b>Got an idea, an open-source project, or an opening on your team?</b><br><br>
+  <a href="mailto:ronnieallen2005@gmail.com?subject=Let's%20build%20something%20together%20%F0%9F%9A%80">
+    <img src="https://img.shields.io/badge/📩_Let's_Talk-ronnieallen2005@gmail.com-7F5AF0?style=for-the-badge&labelColor=0d1117" alt="Email me"/>
   </a>
 </p>
 
+<br>
 
-### 📉 Activity Graph
+## 📊 GitHub Analytics
+
+<div align="center">
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ronnie-allen&theme=react-dark&bg_color=20232a&hide_border=true&line=58a6ff&point=58a6ff" width="100%"/>
+  <a href="https://github.com/ronnie-allen">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ronnie-allen&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true" alt="Stats"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ronnie-allen&layout=compact&langs_count=8&theme=react&hide_border=true&exclude_repo=comp426" alt="Top languages"/>
+  </a>
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ronnie-allen&theme=react-dark&bg_color=0d1117&hide_border=true&line=00c6ff&point=ffffff&area=true&area_color=00c6ff" width="100%" alt="Activity graph"/>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ronnie-allen&theme=radical" alt="Profile details"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ronnie-allen&theme=radical" alt="Repos per language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ronnie-allen&theme=radical" alt="Most commit language"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ronnie-allen&theme=radical" alt="Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ronnie-allen&theme=radical" alt="Productive time"/>
 </p>
 
 ### 💻 Weekly Coding Stats
@@ -191,118 +238,46 @@ Reading: Latest research papers on LLMs and Transformer architectures
 
 </div>
 
-<hr>
+<br>
 
-## 🏅 Achievements & Badges
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ronnie-allen&theme=radical" alt="Contribution Graph" />
-</p>
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ronnie-allen&theme=radical" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ronnie-allen&theme=radical" alt="Most Commit Language" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronnie-allen/ronnie-allen/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ronnie-allen/ronnie-allen/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ronnie-allen/ronnie-allen/output/github-contribution-grid-snake-dark.svg">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ronnie-allen&theme=radical" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ronnie-allen&theme=radical" alt="Productive Time" />
-</p>
+<br>
 
-<hr>
-
-## 🤝 Let's Connect!
-
-<p align="center">
-  💼 Open to collaborating on exciting projects and innovative ideas!
-  <br>
-  🌟 Always happy to help and learn from others
-  <br>
-  📧 Feel free to reach out for collaborations or just a friendly chat!
-</p>
-
-<p align="center">
-  <a href="https://ronnie-a-jeffrey.tech">
-    <img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/ronnie-a-jeffrey-0901b22bb/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ronnieallen2005@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://medium.com/@ronnieallen2005">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://www.instagram.com/ronnie_allen_jeffrey/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
-
-
-## 📫 Quick Contact
-
-<p align="center">
-  <a href="mailto:ronnieallen2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ronnieallen2005%40gmail.com-red?style=flat-square&logo=gmail" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ronnie-a-jeffrey-0901b22bb/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ronnie%20A%20Jeffrey-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
-  </a>
-</p>
-
-<hr>
-
-## 🎯 Goals for 2025 & Beyond
+## 🎯 Goals for 2027 & Beyond
 
 <table align="center">
-  <tr>
-    <td align="center">🚀</td>
-    <td>Master advanced AI agent architectures and RAG systems</td>
-  </tr>
-  <tr>
-    <td align="center">📚</td>
-    <td>Contribute to 5+ open-source projects</td>
-  </tr>
-  <tr>
-    <td align="center">💼</td>
-    <td>Build production-ready AI applications used by thousands</td>
-  </tr>
-  <tr>
-    <td align="center">✍️</td>
-    <td>Write 20+ tech blogs sharing knowledge and tutorials</td>
-  </tr>
-  <tr>
-    <td align="center">🤝</td>
-    <td>Collaborate with amazing developers worldwide</td>
-  </tr>
-  <tr>
-    <td align="center">🏆</td>
-    <td>Participate in AI/ML hackathons and competitions</td>
-  </tr>
+  <tr><td align="center">🚀</td><td>Master advanced AI agent architectures and RAG systems</td></tr>
+  <tr><td align="center">📚</td><td>Contribute to 5+ open-source projects</td></tr>
+  <tr><td align="center">💼</td><td>Build production-ready AI applications used by thousands</td></tr>
+  <tr><td align="center">✍️</td><td>Write 20+ tech blogs sharing knowledge and tutorials</td></tr>
+  <tr><td align="center">🤝</td><td>Collaborate with amazing developers worldwide</td></tr>
+  <tr><td align="center">🏆</td><td>Participate in AI/ML hackathons and competitions</td></tr>
 </table>
 
-<hr>
+<br>
 
-## 💡 Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</p>
-
-
-<hr>
-
-## 📊 Profile Metrics
+## 💡 Dev Wisdom
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/ronnie-allen?label=Followers&style=social" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/ronnie-allen?label=Stars&style=social" alt="Stars" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote"/>
 </p>
-
----
 
 <p align="center">
-  <i>⭐️ From <a href="https://github.com/ronnie-allen">ronnie-allen</a> - Let's build something amazing together!</i>
+  <img src="https://img.shields.io/github/followers/ronnie-allen?label=Followers&style=social" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/ronnie-allen?label=Stars&style=social" alt="Stars"/>
 </p>
+
+<p align="center">
+  <i>⭐ From <a href="https://github.com/ronnie-allen">ronnie-allen</a> — let's build something amazing together!</i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:302b63,100:0f0c29&height=140&section=footer" width="100%" alt="footer"/>
